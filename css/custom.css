@@ -1,0 +1,108 @@
+/* ----------------------------------------------------------------
+	Custom CSS
+
+	Add all your Custom Styled CSS here for New Styles or
+	Overwriting Default Theme Styles for Better Handling Updates
+-----------------------------------------------------------------*/
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@200;300&display=swap');
+.menu-link, h1, h2, h3, h4, h5, h6, body {
+    font-family: 'Exo 2', sans-serif;
+}
+.header-size-md #header-wrap #logo img {
+    height: 40px;
+}
+@media (min-width: 992px) {
+.sticky-header-shrink #header-wrap #logo img {
+    height: 40px;
+}
+}
+body {
+    color: black;
+}
+.content-wrap, #content .content-wrap {
+    padding: 0 !important;
+} 
+.section {
+    padding: 0;
+    margin-top: 0;
+}
+a:hover {
+    color: #0061ab;
+}
+.clearfix a {
+    color: #0061ab;
+    font-weight: bolder;
+}
+.clearfix a:hover {
+    color: red;
+}
+footer a {
+    color: #fff !important;
+}
+footer a:hover {
+    color: #6C6C6C !important;
+}
+#gotoTop:hover {
+    background-color: #0061ab;
+}
+.menu-link:hover {
+    color: #0061ab !important;
+}
+#page-title {
+    padding: 2rem 0;
+    margin-bottom: 20px;
+}
+.fbox-plain .fbox-icon i, .fbox-plain .fbox-icon img {
+    color: #0061ab;
+}
+#page-title {
+    background-color: #202020;
+    border-bottom: 1px solid #EEE;
+}
+#page-title h1 {
+    color:#fff;
+}
+a.grid-item {
+    text-align: center;
+    color: black;
+}
+.fbox-bg.fbox-center {
+    border: 1px solid lightgrey;
+}
+.siv div {
+    color: darkgrey;
+}
+::selection {
+    background-color: #000;
+    color: white;
+}
+.buleti {
+    margin-left: 50px;
+}
+
+.toast-body p a {
+    text-decoration:underline !important;
+    color: white;
+}
+.kolacinja button {
+    background: white;
+    color: #1d61a8;
+    margin-left: 30px;
+    margin-top: 5px;
+}
+.kolacinja {
+    height: 70px;
+    background: #1d61a8;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    color: white;
+    z-index: 999;
+}
+@media (max-width: 767px) {
+    .kolacinja {
+        height: 70px;
+    }
+}

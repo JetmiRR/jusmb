@@ -1,0 +1,119 @@
+/* CSS Document */
+body {
+	padding-top: 0;
+}
+.navbar {
+	background: #11549a;
+	background: -moz-linear-gradient(top, #11549a 0%, #d22f0c 100%);
+	background: -webkit-linear-gradient(top, #11549a 0%, #d22f0c 100%);
+	background: linear-gradient(to bottom, #11549a 0%, #d22f0c 100%);
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#11549a', endColorstr='#d22f0c', GradientType=0 );
+}
+.navbar-nav>li>a {
+	color: #FFF;
+}
+.navbar-brand img {
+	height:40px;
+	width:auto;
+}
+.navbar-brand {
+	height: 45px;
+	padding: 5px 15px;
+}
+.nav>li>a:focus, .nav>li>a:hover {
+	background-color: #d22f0c;
+}
+.nav .open>a, .nav .open>a:focus, .nav .open>a:hover {
+	background-color: #d22f0c;
+}
+.navbar {
+	margin-bottom: 0;
+	border:0;
+}
+.navbar-toggle .icon-bar {
+	background-color: white;
+}
+.navbar-toggle {
+	border: 1px solid #fff;
+}
+.carousel-caption {
+	/*text-shadow: 2px 2px 2px rgba(0,0,0,1);*/
+	   -webkit-text-stroke: 1px black;
+   color: white;
+   text-shadow:
+       3px 3px 0 #000,
+     -1px -1px 0 #000,  
+      1px -1px 0 #000,
+      -1px 1px 0 #000,
+       1px 1px 0 #000;
+}
+.carousel-caption h2 {
+	font-size: 40px;
+}
+.carousel-control.left {
+	background-image: -webkit-linear-gradient(left, rgba(17, 84, 154, 1) 0%, rgba(0, 0, 0, .0001) 100%);
+	background-image:      -o-linear-gradient(left, rgba(17, 84, 154, 1) 0%, rgba(0, 0, 0, .0001) 100%);
+	background-image: -webkit-gradient(linear, left top, right top, from(rgba(17, 84, 154, 1)), to(rgba(0, 0, 0, .0001)));
+	background-image:         linear-gradient(to right, rgba(17, 84, 154, 1) 0%, rgba(0, 0, 0, .0001) 100%);
+ filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#80000000', endColorstr='#00000000', GradientType=1);
+	background-repeat: repeat-x;
+}
+.carousel-control.right {
+	right: 0;
+	left: auto;
+	background-image: -webkit-linear-gradient(left, rgba(0, 0, 0, .0001) 0%, rgba(17, 84, 154, 1) 100%);
+	background-image:      -o-linear-gradient(left, rgba(0, 0, 0, .0001) 0%, rgba(17, 84, 154, 1) 100%);
+	background-image: -webkit-gradient(linear, left top, right top, from(rgba(0, 0, 0, .0001)), to(rgba(17, 84, 154, 1)));
+	background-image:         linear-gradient(to right, rgba(0, 0, 0, .0001) 0%, rgba(17, 84, 154, 1) 100%);
+ filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#00000000', endColorstr='#80000000', GradientType=1);
+	background-repeat: repeat-x;
+}
+h1,h2,h3 {
+	font-family:Lumberjack, Tahoma, Geneva, sans-serif;
+}
+.navbar-nav>li>a {
+	font-family:Lumberjack, Tahoma, Geneva, sans-serif;
+	font-size:20px;
+	padding: 10px 10px;
+}
+.panel-default>.panel-heading {
+    color: #FFF;
+    background-color: #d22f0c;
+    border-color: #ddd;
+}
+.panel-body p {
+	min-height:90px;
+}
+@font-face{
+	font-family:'Lumberjack';
+	src:url('/fonts/Lumberjack.otf') format('truetype');
+}
+
+@media (min-width: 768px) and (max-width: 991px) {/*za na pogolema rezolucija da go snema menito*/
+.navbar-collapse.collapse {
+	display: none !important;
+}
+.navbar-collapse.collapse.in {
+	display: block !important;
+}
+.navbar-header .collapse, .navbar-toggle {
+	display:block !important;
+}
+.navbar-header {
+	float:none;
+}
+}
+@media (min-width: 991px) {
+ul.navbar-right {
+	margin-top: 20px;
+}
+.navbar-brand img {
+	height:80px;
+}
+.navbar-brand {
+	height: 85px;
+}
+.navbar {
+	border-radius:0;
+}
+}
